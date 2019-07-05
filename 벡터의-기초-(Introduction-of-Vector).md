@@ -44,5 +44,5 @@ _k_ **a** = (_k_ a1, _k_ a2, _k_ a3)
 
 벡터의 내적에서 두 벡터 **a**, **b**의 내적이 "0" 이라면 두 벡터는 **직교(orthogonal)** 한다. 
 
-![ddd](file:///C:/Users/USER/iCloudDrive/Desktop/Screen%20Shot%202019-07-04%20at%207.51.45%20PM.png)
+![ddd](file:///C:/Users/USER/iCloudDrive/Desktop/Screen 20Shot 202019-07-04 20at 207.51.45 20PM.png)
 
