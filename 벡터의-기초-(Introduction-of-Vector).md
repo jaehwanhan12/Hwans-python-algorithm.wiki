@@ -45,4 +45,4 @@ _k_ **a** = (_k_ a1, _k_ a2, _k_ a3)
 벡터의 내적에서 두 벡터 **a**, **b**의 내적이 "0" 이라면 두 벡터는 **직교(orthogonal)** 한다. 
 
 
-
+![벡터의 내적 표현식](https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/vector_dotproduct.png)
