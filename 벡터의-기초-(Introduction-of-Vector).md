@@ -67,6 +67,6 @@ _k_ **a** = (_k_ a1, _k_ a2, _k_ a3)
 
 예를 들어 
 
-![복소수1](https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/complex2.png){: width="100" height="100"}
+![복소수1](https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/complex2.png){ width="100" height="100"}
 
-![복소수2](https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/complex1.png)
+![복소수2](https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/complex1.png){ width="100" height="100"}
