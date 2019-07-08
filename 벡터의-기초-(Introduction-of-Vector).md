@@ -67,6 +67,7 @@ _k_ **a** = (_k_ a1, _k_ a2, _k_ a3)
 
 예를 들어 
 
-![복소수1](https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/complex2.png){ width="100" height="100"}
+<img src="https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/complex2.png" width="500">
 
-![복소수2](https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/complex1.png){ width="100" height="100"}
+로 얻은 후 아래의 대응관계를 참고한다면, 위의  두 연산은 벡터의 덧셈, 벡터의 실수배와 같다고 할 수 있다. 
+<img src="https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/complex1.png" width="300">
