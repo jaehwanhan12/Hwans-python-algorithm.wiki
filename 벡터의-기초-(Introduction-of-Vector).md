@@ -46,3 +46,5 @@ _k_ **a** = (_k_ a1, _k_ a2, _k_ a3)
 
 
 ![벡터의 내적 표현식](https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/vector_dotproduct.png)
+
+벡터의 내적 표현식이다. 모두 동일하게 표현가능하다. 표현이란 것은 굉장히 중요하다. 이를 알아야 다른 공식에서도 내적이란 것을 알고 그 의미를 잘 파악할 수 있다. 
