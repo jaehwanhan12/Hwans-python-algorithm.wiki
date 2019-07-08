@@ -48,3 +48,25 @@ _k_ **a** = (_k_ a1, _k_ a2, _k_ a3)
 ![벡터의 내적 표현식](https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/vector_dotproduct.png)
 
 벡터의 내적 표현식이다. 모두 동일하게 표현가능하다. 표현이란 것은 굉장히 중요하다. 이를 알아야 다른 공식에서도 내적이란 것을 알고 그 의미를 잘 파악할 수 있다. 
+
+## 벡터의 좌표와 복소수
+
+벡터의 표현법은 좌표의 표현법과 같다. 다시 말해, (3,1)은 2차원 벡터이면서, 좌표평면위의 한 점을 뜻하기도한다. 
+
+3차원에서 또한 (1,4,3)은 3차원 벡터이지만 공간좌표에서의 한 점이라고 할 수 있다. 
+
+벡터 (2,5)는 좌표평면의 원점 O(0,0)에서 시작하여 점 P(2,5)로 끝나는 화살표로 표현이 가능하다. 또한, 복소평면에서는 복소수를 
+
+좌표평면위에 표현하기위해서 x축을 실수축, y축을 허수축으로 잡는데, (-2,3)은 복소수 z = -2 + 3i 를 뜻한다. 
+
+
+
+복소수에 대해 조금 더 얘기해보자.
+
+복소수와 벡터 사이의 관계는 복소수의 덕셈, 뺄셈, 실수배는 2차원 벡터에서 똑같다. 
+
+예를 들어 
+
+![복소수1](https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/complex2.png){: width="100" height="100"}
+
+![복소수2](https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/complex1.png)
