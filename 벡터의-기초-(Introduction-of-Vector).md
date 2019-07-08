@@ -59,7 +59,7 @@ _k_ **a** = (_k_ a1, _k_ a2, _k_ a3)
 
 좌표평면위에 표현하기위해서 x축을 실수축, y축을 허수축으로 잡는데, (-2,3)은 복소수 z = -2 + 3i 를 뜻한다. 
 
-<img src="https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/vector_coordinate.png" width=400></center>
+<img src="https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/vector_coordinate.png" width=300></center>
 
 복소수에 대해 조금 더 얘기해보자.
 
