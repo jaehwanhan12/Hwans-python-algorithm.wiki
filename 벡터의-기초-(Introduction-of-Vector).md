@@ -44,7 +44,7 @@ _k_ **a** = (_k_ a1, _k_ a2, _k_ a3)
 
 벡터의 내적에서 두 벡터 **a**, **b**의 내적이 "0" 이라면 두 벡터는 **직교(orthogonal)** 한다. 
 
-<img src="https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/vector_dotproduct.png" width=300></center>
+<img src="https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/vector_dotproduct.png" width=400></center>
 
 벡터의 내적 표현식이다. 모두 동일하게 표현가능하다. 표현이란 것은 굉장히 중요하다. 이를 알아야 다른 공식에서도 내적이란 것을 알고 그 의미를 잘 파악할 수 있다. 
 
@@ -86,7 +86,37 @@ _k_ **a** = (_k_ a1, _k_ a2, _k_ a3)
 
 예를들어, 사과 두 개, 자동차 두 대, 사람 두명, 연필 두 개 등으로 부터 얻은 공통점을 찾아내었을때, '둘' 이라고 이름 붙이고 '2'라는 
 
-기호를 쓴다고하자. 이러한 과정을 **추상화** 라고 한다. 사람들이 2라는 수를 보면 그것이 무슨 뜻인지 알 수 있는 이유가 바로 이런 **추상화능력** 이 있끼 때문이다. 
+기호를 쓴다고하자. 이러한 과정을 **추상화** 라고 한다. 사람들이 2라는 수를 보면 그것이 무슨 뜻인지 알 수 있는 이유가 바로 이런 **추상화능력** 이 있기 때문이다. 
 
 사과, 자동차, 사람, 연필은 공통점이 없지만 '둘' 이라는 공통점을 찾아낸 것인데, 이와 비슷하게 벡터와 함수는 아무런 공통점이 없어보이지만, 추상적인 공통점이 있다. 
+
+식으로 보기위해 이차함수와 3차원 벡터의 공통점을 살펴보자.
+
+먼저, 이차함수의 연산이다. 
+
+<img src="https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/vector_function1.png" width="800"></center>
+
+다음으로, 벡터의 연산이다. 
+
+<img src="https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/vector_function2.png" width="800"></center>
+
+함수의 연산과 벡터의 연산을 비교해보면, 
+
+<img src="https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/vector_function3.png" width="800"></center>
+
+라는 대응관계가 있을때, 이차함수의 덧셈과 3차원 벡터의 덧셈은 똑같은 연산이라는 것을 알 수 있다. 또한, 실수배 역시 똑같다.
+
+이러한 관계를 **동형(isomorphic)** 이라고 하며, 대응관계를 **동형사상(isomorphism)** 이라고한다. 
+
+### 마치며..
+
+전체적인 벡터의 기본적인 개념을 알아보았고, 좌표 표현법, 복소수개념으로 확장까지 해보았다. 
+
+또한, 벡터의 덧셈, 실수배와 함수와 덧셈과 실수배 성질이 동형임을 보았다. 
+
+칸토어(Cantor)의 수학의 본질은 자유로움에 있는지 모른다 말처럼 벡터, 함수, 앞으로 배울 행렬은 유동적인 공통점을
+
+지니고 있음을 보았다. 이 점을 기억하며 행렬을 공부하면 이해에 도움이 될 수 있고 창의적인 사고를 할 수 있을 것 같다. 
+
+다음에는 본격적으로 행렬의 기초를 다루고 나아가 고유벡터와 고유값을 배우도록 하겠다. 
 
