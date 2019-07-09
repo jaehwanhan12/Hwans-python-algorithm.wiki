@@ -98,11 +98,11 @@ _k_ **a** = (_k_ a1, _k_ a2, _k_ a3)
 
 다음으로, 벡터의 연산이다. 
 
-<img src="https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/vector_function2.png" width="800"></center>
+<img src="https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/vector_function2.png" width="500"></center>
 
 함수의 연산과 벡터의 연산을 비교해보면, 
 
-<img src="https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/vector_function3.png" width="800"></center>
+<img src="https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/vector_function3.png" width="400"></center>
 
 라는 대응관계가 있을때, 이차함수의 덧셈과 3차원 벡터의 덧셈은 똑같은 연산이라는 것을 알 수 있다. 또한, 실수배 역시 똑같다.
 
