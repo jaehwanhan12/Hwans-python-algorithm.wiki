@@ -59,7 +59,7 @@ _k_ **a** = (_k_ a1, _k_ a2, _k_ a3)
 
 좌표평면위에 표현하기위해서 x축을 실수축, y축을 허수축으로 잡는데, (-2,3)은 복소수 z = -2 + 3i 를 뜻한다. 
 
-<img src="https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/vector_coordinate.png" width=300></center>
+<img src="https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/vector_coordinates.png" width=300></center>
 
 복소수에 대해 조금 더 얘기해보자.
 
@@ -67,11 +67,11 @@ _k_ **a** = (_k_ a1, _k_ a2, _k_ a3)
 
 예를 들어 
 
-<img src="https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/complex2.png" width="500"></center>
+<img src="https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/complex1.png" width="500"></center>
 
 로 얻은 후 아래의 대응관계를 참고한다면, 위의  두 연산은 벡터의 덧셈, 벡터의 실수배와 같다고 할 수 있다. 
 
-<img src="https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/complex1.png" width="320"></center>
+<img src="https://github.com/jaehwanhan12/Hwans-python-algorithm/blob/master/complex2.png" width="320"></center>
 
 즉,벡터와 복소수 사이의 관계는 덧셈과 실수배는 같다고 할 수 있다. 하지만, 복소의 곱셈과 벡터의 내적은 다른 연산이다.
 
